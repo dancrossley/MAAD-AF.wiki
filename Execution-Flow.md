@@ -50,7 +50,7 @@ optional file output"]
 
 ### 1. Entrypoint
 
-The tool starts in [MAAD_Attack.ps1](../MAAD_Attack.ps1).
+The tool starts in [MAAD_Attack.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/MAAD_Attack.ps1).
 
 That script:
 
@@ -64,8 +64,8 @@ That script:
 
 The main startup work is split across:
 
-- [MAAD_Initialization.ps1](../Library/MAAD_Initialization.ps1)
-- [MAAD_Basic_Modules.ps1](../Library/MAAD_Basic_Modules.ps1)
+- [MAAD_Initialization.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Initialization.ps1)
+- [MAAD_Basic_Modules.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Basic_Modules.ps1)
 
 The bootstrap phase handles:
 
@@ -77,7 +77,7 @@ The bootstrap phase handles:
 
 ## 3. Main Menu
 
-The main user experience lives in [MAAD_Attack_Arsenal.ps1](../Library/MAAD_Attack_Arsenal.ps1).
+The main user experience lives in [MAAD_Attack_Arsenal.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Attack_Arsenal.ps1).
 
 This file defines:
 
@@ -89,7 +89,7 @@ Conceptually, this file is the tool's command router.
 
 ## 4. Shared Prompt and Selector Layer
 
-Most features do not prompt or validate input directly. Instead they call shared helpers from [MAAD_Basic_Modules.ps1](../Library/MAAD_Basic_Modules.ps1), such as:
+Most features do not prompt or validate input directly. Instead they call shared helpers from [MAAD_Basic_Modules.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Basic_Modules.ps1), such as:
 
 - `EnterAccount`
 - `EnterGroup`
@@ -103,8 +103,8 @@ These helpers both validate input and populate shared global variables that late
 
 If a feature requires service connectivity, it usually relies on:
 
-- [MAAD_Credential_Store_Manager.ps1](../Library/MAAD_Credential_Store_Manager.ps1)
-- [Access_Modules.ps1](../Library/Access_Modules.ps1)
+- [MAAD_Credential_Store_Manager.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Credential_Store_Manager.ps1)
+- [Access_Modules.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/Access_Modules.ps1)
 
 The flow is usually:
 
@@ -119,7 +119,7 @@ Feature functions are grouped mostly by domain:
 - [ReconModules.ps1](../Library/ReconModules.ps1)
 - [Compliance_Modules.ps1](../Library/Compliance_Modules.ps1)
 - [SharepointModules.ps1](../Library/SharepointModules.ps1)
-- small focused files like [ResetPassword.ps1](../Library/ResetPassword.ps1) and [DisableMFA.ps1](../Library/DisableMFA.ps1)
+- small focused files like [ResetPassword.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/ResetPassword.ps1) and [DisableMFA.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/DisableMFA.ps1)
 
 Most actions follow this rough pattern:
 
@@ -144,7 +144,7 @@ Many attack actions also offer a best-effort revert step after success.
 
 ## 8. Return to Menu
 
-After execution, most features call `MAADPause` and return to the submenu loop in [MAAD_Attack_Arsenal.ps1](../Library/MAAD_Attack_Arsenal.ps1).
+After execution, most features call `MAADPause` and return to the submenu loop in [MAAD_Attack_Arsenal.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Attack_Arsenal.ps1).
 
 ## Important Structural Note
 
