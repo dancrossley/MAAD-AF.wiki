@@ -4,9 +4,9 @@ This folder is a repo-local wiki for understanding how MAAD-AF is put together a
 
 It is organized around the questions that come up most often when changing or testing the tool:
 
-- [Execution Flow](./Execution-Flow.md)
-- [Authentication and Access](./Authentication-and-Access.md)
-- [Feature to Session Matrix](./Feature-to-Session-Matrix.md)
+- [Execution-Flow](https://github.com/dancrossley/MAAD-AF/wiki/Execution-Flow)
+- [Authentication and Access](https://github.com/dancrossley/MAAD-AF/wiki/Authentication-and-Access)
+- [Feature to Session Matrix](https://github.com/dancrossley/MAAD-AF/wiki/MAAD-Feature-to-Entra-M365-Session-Matrix)
 
 ## What This Wiki Covers
 
@@ -24,5 +24,5 @@ It is organized around the questions that come up most often when changing or te
 
 ## Notes
 
-- This wiki reflects the current Entra-based branch structure and behavior.
+- This wiki reflects the current Entra-based branch structure and behaviour.
 - Some feature paths still use alias-backed legacy AzureAD cmdlets internally, but their intended session model is documented here using the current Entra/Graph architecture.
