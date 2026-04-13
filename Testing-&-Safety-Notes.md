@@ -1,4 +1,4 @@
-- automated and manual test documentation lives in [Tests/README.md](./Tests/README.md)
+- automated and manual test documentation lives in [Tests/README.md](https://github.com/dancrossley/MAAD-AF/blob/main/Tests/README.md)
 - use only in lab, test, or explicitly approved customer environments
 - some workflows change tenant state and can affect access, policies, mailbox behaviour, or compliance data
 - many actions require manual verification and cleanup
