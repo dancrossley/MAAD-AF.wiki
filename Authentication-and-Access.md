@@ -34,7 +34,7 @@ Those sessions are not interchangeable.
 
 ### Credential Selection
 
-Handled by `UseCredential()` in [MAAD_Credential_Store_Manager.ps1](../Library/MAAD_Credential_Store_Manager.ps1).
+Handled by `UseCredential()` in [MAAD_Credential_Store_Manager.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Credential_Store_Manager.ps1).
 
 Supported inputs:
 
@@ -45,7 +45,7 @@ Supported inputs:
 
 ### Session Establishment
 
-Handled by `EstablishAccess()` in [Access_Modules.ps1](../Library/Access_Modules.ps1).
+Handled by `EstablishAccess()` in [Access_Modules.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/Access_Modules.ps1).
 
 That function routes to one service connector:
 
