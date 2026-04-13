@@ -7,6 +7,7 @@ It is organised around the questions that come up most often when changing or te
 - [Execution-Flow](https://github.com/dancrossley/MAAD-AF/wiki/Execution-Flow)
 - [Authentication and Access](https://github.com/dancrossley/MAAD-AF/wiki/Authentication-and-Access)
 - [Feature to Session Matrix](https://github.com/dancrossley/MAAD-AF/wiki/MAAD-Feature-to-Entra-M365-Session-Matrix)
+- [Testing and Safety Notes](https://github.com/dancrossley/MAAD-AF/wiki/Testing-&-Safety-Notes)
 
 ## What This Wiki Covers
 
