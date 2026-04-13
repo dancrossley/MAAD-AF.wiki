@@ -114,13 +114,6 @@ The flow is usually:
 
 ## 6. Feature Execution
 
-Feature functions are grouped mostly by domain:
-
-- [ReconModules.ps1](../Library/ReconModules.ps1)
-- [Compliance_Modules.ps1](../Library/Compliance_Modules.ps1)
-- [SharepointModules.ps1](../Library/SharepointModules.ps1)
-- small focused files like [ResetPassword.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/ResetPassword.ps1) and [DisableMFA.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/DisableMFA.ps1)
-
 Most actions follow this rough pattern:
 
 1. show MITRE context
