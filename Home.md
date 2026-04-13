@@ -4,6 +4,7 @@ This folder is a repo-local wiki for understanding how MAAD-AF is put together a
 
 It is organized around the questions that come up most often when changing or testing the tool:
 
+- [Getting Started](https://github.com/dancrossley/MAAD-AF/wiki/Getting-Started)
 - [Execution-Flow](https://github.com/dancrossley/MAAD-AF/wiki/Execution-Flow)
 - [Authentication and Access](https://github.com/dancrossley/MAAD-AF/wiki/Authentication-and-Access)
 - [Feature to Session Matrix](https://github.com/dancrossley/MAAD-AF/wiki/MAAD-Feature-to-Entra-M365-Session-Matrix)
