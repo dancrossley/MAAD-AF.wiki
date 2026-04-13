@@ -12,7 +12,7 @@ Instead, it:
 2. opens a service-specific PowerShell session
 3. runs features that depend on that session
 
-That orchestration starts in [Access_Modules.ps1](../Library/Access_Modules.ps1) and [MAAD_Credential_Store_Manager.ps1](../Library/MAAD_Credential_Store_Manager.ps1).
+That orchestration starts in [Access_Modules.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/Access_Modules.ps1) and [MAAD_Credential_Store_Manager.ps1](https://github.com/dancrossley/MAAD-AF/blob/main/Library/MAAD_Credential_Store_Manager.ps1).
 
 ## Why There Are So Many Access Options
 
