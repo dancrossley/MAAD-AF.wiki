@@ -16,12 +16,6 @@ It is organized around the questions that come up most often when changing or te
 - which features depend on which service session
 - where the current structure is strong, where it is fragile, and how to refactor it safely
 
-## Recommended Reading Order
-
-1. [Execution Flow](./Execution-Flow.md)
-2. [Authentication and Access](./Authentication-and-Access.md)
-3. [Feature to Session Matrix](./Feature-to-Session-Matrix.md)
-
 ## Notes
 
 - This wiki reflects the current Entra-based branch structure and behaviour.
